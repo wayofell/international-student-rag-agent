@@ -1,0 +1,1 @@
+Study in Korea gives an initial foreign resident registration deadline for a student entering Korea for a stay longer than 90 days. The student generally registers within 90 days of entry. The guide lists a passport and evidence of the place of residence among the required items. It treats changes of status and exceptions separately.

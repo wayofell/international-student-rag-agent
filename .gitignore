@@ -1,0 +1,34 @@
+# Environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local runtime data (Chroma index, cached E5 model, uploaded originals)
+.runtime/
+
+# Python and test/lint caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS and IDE files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+
+# Local evaluation outputs and archives
+docs/live-results.*
+docs/repeat-results.*
+*.zip

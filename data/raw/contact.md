@@ -1,0 +1,1 @@
+The Korea Immigration Service runs telephone counselling on immigration and life in Korea. From within Korea the contact number is 1345, on a mobile or landline. The published weekday schedule is 09:00–22:00. After 18:00 the languages available are Korean, English and Chinese. The recorded menu offers option 0 to speak to a counsellor.

@@ -1,0 +1,12 @@
+corpus,filename,title,category,url,published,reviewed,kind,english_title
+official,campus.md,인하공업전문대학,university,https://cstem.inhatc.ac.kr/kr/index.do,,2026-11-29,source note,Inha Technical College
+official,academics.md,교무팀 조직개편에 따른 부서 변경 및 학사 민원업무 처리 안내,academics,https://cstem.inhatc.ac.kr/bbs/kr/11/102378/artclView.do,2025-08-25,2026-11-29,source note,Academic office reorganization and student enquiries
+official,housing.md,관생수칙,dormitory,https://dorm.inhatc.ac.kr/dorm/3827/subview.do,,2026-11-29,source note,Residence hall rules
+official,topik.md,한국어능력시험(TOPIK),topik,https://www.niied.go.kr/web/niied/contents/niied_topik,,2026-11-29,source note,Test of Proficiency in Korean (TOPIK)
+official,study-visa.md,Student Visa and Stay Status,visa,https://www.studyinkorea.go.kr/en/plan/visaAndStay.do,,2026-11-29,source note,
+official,employment.md,Employment System for Foreigners,employment,https://www.studyinkorea.go.kr/en/work/aboutForeignerEmploymentSystem.do,,2026-11-29,source note,
+official,registration.md,Residence Eligibility and Stay Duration,residence,https://www.studyinkorea.go.kr/en/life/residenceAndStayInfo.do,,2026-11-29,source note,
+official,contact.md,Immigration Contact Center (1345),faq,https://www.immigration.go.kr/immigration_eng/1862/subview.do,,2026-11-29,source note,
+official,article20.txt,출입국관리법 제20조,employment,https://www.law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1035220467,2026-08-04,2026-11-29,statutory text,"Immigration Act, Article 20"
+sample,orientation.md,SAMPLE DATA — Cedar welcome desk,faq,,,,SAMPLE DATA,
+sample,sample-housing.txt,SAMPLE DATA — Cedar residence practice guide,dormitory,,,,SAMPLE DATA,

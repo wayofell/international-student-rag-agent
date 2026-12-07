@@ -1,0 +1,17 @@
+services:
+  assistant:
+    build: .
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      OPENAI_TIMEOUT_SECONDS: ${OPENAI_TIMEOUT_SECONDS:-35}
+      AGENT_MAX_SEARCHES: ${AGENT_MAX_SEARCHES:-3}
+      RAG_TOP_K: ${RAG_TOP_K:-4}
+      RAG_MIN_SCORE: ${RAG_MIN_SCORE:-0.76}
+    volumes:
+      - student_library:/app/.runtime
+
+volumes:
+  student_library:

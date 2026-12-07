@@ -1,0 +1,1 @@
+SAMPLE DATA. Cedar is a fictional training campus. The welcome desk for the practice orientation is in Juniper Studio. Its demonstration check-in word is ORBIT. These details exist only in the sample collection.

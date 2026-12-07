@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-03",
+  "model": "gpt-4.1-mini",
+  "corpus": "Nine official starters plus the college admissions guide",
+  "guide_sha256": "69ac79ea8e89230c3a0572ae60d23f39beec8bd0ccf6207514e62cbd9e6ef81c",
+  "prior_field": "Zero-based index of the previous user and assistant exchange supplied to this turn, or null for a new conversation.",
+  "cases": [
+    {
+      "language": "en",
+      "question": "Which department and office should I submit the documents to?",
+      "prior": null,
+      "status": "clarify_documents",
+      "answer": "Which documents are you submitting: an admissions application, housing paperwork, visa documents, or something else?",
+      "sources": [],
+      "searches": [],
+      "expected_page_or_status": "clarify_documents"
+    },
+    {
+      "language": "en",
+      "question": "The 2027 international admissions application.",
+      "prior": 0,
+      "status": "answered",
+      "answer": "Submit the application documents to Office of International Affairs, Room 412, Main building, Inha Technical College. [1]",
+      "sources": [
+        {
+          "file": "inhatc-2027-international-admissions.pdf",
+          "page": 4
+        }
+      ],
+      "searches": [
+        {
+          "query": "submission destination 2027 international admissions application",
+          "keywords": [
+            "제출처",
+            "제출방법",
+            "국제",
+            "입학"
+          ],
+          "category": "university"
+        }
+      ],
+      "expected_page_or_status": 4
+    },
+    {
+      "language": "en",
+      "question": "Is there a Department of Computer Science?",
+      "prior": null,
+      "status": "answered",
+      "answer": "The guide lists computing-related programmes (AI소프트웨어학과, AI컴퓨터학과). These Korean entries do not establish an exact English title of “Department of Computer Science”. [1]",
+      "sources": [
+        {
+          "file": "inhatc-2027-international-admissions.pdf",
+          "page": 2
+        }
+      ],
+      "searches": [
+        {
+          "query": "Department of Computer Science",
+          "keywords": [
+            "컴퓨터",
+            "소프트웨어"
+          ],
+          "category": null
+        }
+      ],
+      "expected_page_or_status": 2
+    },
+    {
+      "language": "ko",
+      "question": "서류를 어느 부서에 제출하면 되나요?",
+      "prior": null,
+      "status": "clarify_documents",
+      "answer": "어떤 서류를 제출하시나요? 입학 지원, 생활관, 비자 또는 다른 업무인지 알려 주세요.",
+      "sources": [],
+      "searches": [],
+      "expected_page_or_status": "clarify_documents"
+    },
+    {
+      "language": "ko",
+      "question": "2027학년도 외국인 특별전형 지원서류입니다.",
+      "prior": 3,
+      "status": "answered",
+      "answer": "지원서류 제출처는 다음과 같습니다. 인하공업전문대학 본관 412호 국제교류팀 (인천광역시 미추홀구 인하로 100) [1]",
+      "sources": [
+        {
+          "file": "inhatc-2027-international-admissions.pdf",
+          "page": 4
+        }
+      ],
+      "searches": [
+        {
+          "query": "2027학년도 외국인 특별전형 지원서류 제출처",
+          "keywords": [
+            "제출처",
+            "제출방법",
+            "외국인",
+            "특별전형"
+          ],
+          "category": "university"
+        }
+      ],
+      "expected_page_or_status": 4
+    },
+    {
+      "language": "ko",
+      "question": "컴퓨터 관련 학과가 있나요?",
+      "prior": null,
+      "status": "answered",
+      "answer": "모집요강에 기재된 관련 학과는 다음과 같습니다. AI소프트웨어학과, AI컴퓨터학과. [1]",
+      "sources": [
+        {
+          "file": "inhatc-2027-international-admissions.pdf",
+          "page": 2
+        }
+      ],
+      "searches": [
+        {
+          "query": "컴퓨터 관련 학과",
+          "keywords": [
+            "컴퓨터",
+            "소프트웨어"
+          ],
+          "category": "university"
+        }
+      ],
+      "expected_page_or_status": 2
+    },
+    {
+      "language": "en",
+      "question": "According to the 2027 International Admissions Guide, which office and room should I send my application documents to?",
+      "prior": null,
+      "status": "answered",
+      "answer": "Submit the application documents to Office of International Affairs, Room 412, Main building, Inha Technical College. [1]",
+      "sources": [
+        {
+          "file": "inhatc-2027-international-admissions.pdf",
+          "page": 4
+        }
+      ],
+      "searches": [
+        {
+          "query": "application documents submission office room 2027 International Admissions Guide",
+          "keywords": [
+            "제출처",
+            "제출방법"
+          ],
+          "category": null
+        }
+      ],
+      "expected_page_or_status": 4
+    },
+    {
+      "language": "en",
+      "question": "What is the exact dormitory fee for spring 2028?",
+      "prior": null,
+      "status": "no_evidence",
+      "answer": "I couldn’t find enough evidence in this library to answer.",
+      "sources": [],
+      "searches": [
+        {
+          "query": "dormitory fee spring 2028",
+          "keywords": [],
+          "category": "dormitory"
+        }
+      ],
+      "expected_page_or_status": "no_evidence"
+    }
+  ]
+}

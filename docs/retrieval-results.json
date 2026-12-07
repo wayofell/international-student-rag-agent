@@ -1,0 +1,678 @@
+{
+  "mode": "retrieval",
+  "dataset_sha256": "c898ad252b0cf6872fd7d9683b017b4b0dd894a96ee480ddf0d8d684fdf2fb4c",
+  "started_utc": "2026-11-29T13:09:44+00:00",
+  "embedding": "e5-small-q8-761b726dd34f-mean-v1",
+  "pipeline": "page-split700-overlap110-bilingual-v3",
+  "top_k": 4,
+  "min_score": 0.76,
+  "python": "3.12.14",
+  "chromadb": "1.5.9",
+  "onnxruntime": "1.32.0",
+  "corpus_sha256": {
+    "employment.md": "449929076785b17531956cc74259829cf4790b44285f76f671888b73e33c03b3",
+    "contact.md": "5f3e1f1d5d87734ba304ef2c92110930c426077722dd978f3f901441540c55d4",
+    "registration.md": "02416aed1582e2d47cdc2e212ea6e10d65886ff7feb08306f51a148aec5761a5",
+    "study-visa.md": "7c8e0d5d68263944c847cd6993a51129c540292c784c75e5a9f79b10cf9ba7e0",
+    "housing.md": "0522a702dd537b36bd623d9aacffe542f41f5034a6a469db34f4be5d43dedaf7",
+    "academics.md": "7cc5c70876bcdd9df8555c4c41ad2ea5026f558b583323532aa6be59a07909ae",
+    "campus.md": "d81d0c6a8afd99e36886dd05b8624603059a2b786da15b696b389c2ca609e612",
+    "article20.txt": "61757bae4226585f604b38651f33230a0b0e7e87199301bffd0a05f718b7cd6d",
+    "topik.md": "38db9ee86337f77f1e53b0099596aeeaad3005ceae5565ae0709a5e6d1d96e79"
+  },
+  "retrieval": {
+    "summary": {
+      "questions": 28,
+      "answerable": 20,
+      "recall_at_k": 1.0,
+      "retrieval_relevance": 0.3,
+      "median_ms": 19.2,
+      "p95_ms": 29.14
+    },
+    "cases": [
+      {
+        "id": "Q01",
+        "language": "en",
+        "latency_ms": 23.24,
+        "ranked": [
+          {
+            "file": "contact.md",
+            "score": 0.9185
+          },
+          {
+            "file": "employment.md",
+            "score": 0.8335
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8298
+          },
+          {
+            "file": "registration.md",
+            "score": 0.8119
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q02",
+        "language": "en",
+        "latency_ms": 20.24,
+        "ranked": [
+          {
+            "file": "study-visa.md",
+            "score": 0.8479
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7949
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.5
+      },
+      {
+        "id": "Q03",
+        "language": "en",
+        "latency_ms": 24.93,
+        "ranked": [
+          {
+            "file": "registration.md",
+            "score": 0.8708
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8039
+          },
+          {
+            "file": "employment.md",
+            "score": 0.8023
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7989
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q04",
+        "language": "en",
+        "latency_ms": 24.05,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.8644
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7817
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.777
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.3333333333333333
+      },
+      {
+        "id": "Q05",
+        "language": "en",
+        "latency_ms": 23.13,
+        "ranked": [
+          {
+            "file": "registration.md",
+            "score": 0.8081
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7983
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7931
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7902
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q06",
+        "language": "en",
+        "latency_ms": 29.95,
+        "ranked": [
+          {
+            "file": "academics.md",
+            "score": 0.7839
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7676
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q07",
+        "language": "en",
+        "latency_ms": 27.04,
+        "ranked": [],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q08",
+        "language": "ko",
+        "latency_ms": 26.84,
+        "ranked": [
+          {
+            "file": "academics.md",
+            "score": 0.8973
+          },
+          {
+            "file": "campus.md",
+            "score": 0.8903
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8336
+          },
+          {
+            "file": "contact.md",
+            "score": 0.7864
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q09",
+        "language": "ko",
+        "latency_ms": 26.42,
+        "ranked": [
+          {
+            "file": "housing.md",
+            "score": 0.8971
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.8277
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8196
+          },
+          {
+            "file": "registration.md",
+            "score": 0.8168
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q10",
+        "language": "ko",
+        "latency_ms": 26.75,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.8274
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8225
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7881
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7859
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q11",
+        "language": "ko",
+        "latency_ms": 21.59,
+        "ranked": [
+          {
+            "file": "campus.md",
+            "score": 0.8762
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8389
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7962
+          },
+          {
+            "file": "contact.md",
+            "score": 0.7893
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q12",
+        "language": "ko",
+        "latency_ms": 29.14,
+        "ranked": [
+          {
+            "file": "article20.txt",
+            "score": 0.9327
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8443
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8151
+          },
+          {
+            "file": "topik.md",
+            "score": 0.8041
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q13",
+        "language": "ko",
+        "latency_ms": 22.59,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.8378
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7924
+          },
+          {
+            "file": "campus.md",
+            "score": 0.7885
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7851
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q14",
+        "language": "ko",
+        "latency_ms": 19.54,
+        "ranked": [
+          {
+            "file": "housing.md",
+            "score": 0.8148
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7768
+          },
+          {
+            "file": "topik.md",
+            "score": 0.7766
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7606
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q15",
+        "language": "en",
+        "latency_ms": 18.86,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.846
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7779
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7601
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.3333333333333333
+      },
+      {
+        "id": "Q16",
+        "language": "en",
+        "latency_ms": 18.57,
+        "ranked": [
+          {
+            "file": "employment.md",
+            "score": 0.7688
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7608
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7602
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.3333333333333333
+      },
+      {
+        "id": "Q17",
+        "language": "en",
+        "latency_ms": 18.82,
+        "ranked": [
+          {
+            "file": "employment.md",
+            "score": 0.8901
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8285
+          },
+          {
+            "file": "registration.md",
+            "score": 0.7954
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7919
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q18",
+        "language": "en",
+        "latency_ms": 16.65,
+        "ranked": [
+          {
+            "file": "campus.md",
+            "score": 0.7818
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7654
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.5
+      },
+      {
+        "id": "Q19",
+        "language": "en",
+        "latency_ms": 18.01,
+        "ranked": [
+          {
+            "file": "study-visa.md",
+            "score": 0.8454
+          },
+          {
+            "file": "employment.md",
+            "score": 0.8062
+          },
+          {
+            "file": "contact.md",
+            "score": 0.799
+          },
+          {
+            "file": "registration.md",
+            "score": 0.7736
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.5
+      },
+      {
+        "id": "Q20",
+        "language": "en",
+        "latency_ms": 17.06,
+        "ranked": [
+          {
+            "file": "registration.md",
+            "score": 0.7731
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7722
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7613
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q21",
+        "language": "en",
+        "latency_ms": 16.62,
+        "ranked": [
+          {
+            "file": "employment.md",
+            "score": 0.8215
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8071
+          },
+          {
+            "file": "contact.md",
+            "score": 0.8065
+          },
+          {
+            "file": "registration.md",
+            "score": 0.7981
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q22",
+        "language": "ko",
+        "latency_ms": 17.95,
+        "ranked": [
+          {
+            "file": "contact.md",
+            "score": 0.868
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.816
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8126
+          },
+          {
+            "file": "registration.md",
+            "score": 0.7977
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q23",
+        "language": "ko",
+        "latency_ms": 17.45,
+        "ranked": [
+          {
+            "file": "housing.md",
+            "score": 0.8333
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8186
+          },
+          {
+            "file": "topik.md",
+            "score": 0.786
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7843
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q24",
+        "language": "ko",
+        "latency_ms": 17.12,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.8964
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7742
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7673
+          },
+          {
+            "file": "employment.md",
+            "score": 0.765
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q25",
+        "language": "ko",
+        "latency_ms": 17.14,
+        "ranked": [
+          {
+            "file": "study-visa.md",
+            "score": 0.8205
+          },
+          {
+            "file": "registration.md",
+            "score": 0.8126
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.8109
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8068
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q26",
+        "language": "ko",
+        "latency_ms": 18.59,
+        "ranked": [
+          {
+            "file": "article20.txt",
+            "score": 0.8747
+          },
+          {
+            "file": "employment.md",
+            "score": 0.8456
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8369
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8238
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q27",
+        "language": "ko",
+        "latency_ms": 17.2,
+        "ranked": [
+          {
+            "file": "academics.md",
+            "score": 0.8055
+          },
+          {
+            "file": "campus.md",
+            "score": 0.8037
+          },
+          {
+            "file": "topik.md",
+            "score": 0.7903
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7898
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q28",
+        "language": "ko",
+        "latency_ms": 17.79,
+        "ranked": [
+          {
+            "file": "housing.md",
+            "score": 0.8128
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7975
+          },
+          {
+            "file": "campus.md",
+            "score": 0.7742
+          },
+          {
+            "file": "topik.md",
+            "score": 0.7622
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      }
+    ]
+  }
+}

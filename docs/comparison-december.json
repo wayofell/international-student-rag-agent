@@ -1,0 +1,2076 @@
+{
+  "mode": "compare",
+  "dataset_sha256": "c898ad252b0cf6872fd7d9683b017b4b0dd894a96ee480ddf0d8d684fdf2fb4c",
+  "started_utc": "2026-12-03T08:41:09+00:00",
+  "embedding": "e5-small-q8-761b726dd34f-mean-v1",
+  "pipeline": "page-split700-overlap110-bilingual-v3",
+  "top_k": 4,
+  "min_score": 0.76,
+  "python": "3.12.14",
+  "chromadb": "1.5.9",
+  "onnxruntime": "1.32.0",
+  "corpus_sha256": {
+    "employment.md": "449929076785b17531956cc74259829cf4790b44285f76f671888b73e33c03b3",
+    "contact.md": "5f3e1f1d5d87734ba304ef2c92110930c426077722dd978f3f901441540c55d4",
+    "registration.md": "02416aed1582e2d47cdc2e212ea6e10d65886ff7feb08306f51a148aec5761a5",
+    "study-visa.md": "7c8e0d5d68263944c847cd6993a51129c540292c784c75e5a9f79b10cf9ba7e0",
+    "housing.md": "0522a702dd537b36bd623d9aacffe542f41f5034a6a469db34f4be5d43dedaf7",
+    "academics.md": "7cc5c70876bcdd9df8555c4c41ad2ea5026f558b583323532aa6be59a07909ae",
+    "campus.md": "d81d0c6a8afd99e36886dd05b8624603059a2b786da15b696b389c2ca609e612",
+    "article20.txt": "61757bae4226585f604b38651f33230a0b0e7e87199301bffd0a05f718b7cd6d",
+    "topik.md": "38db9ee86337f77f1e53b0099596aeeaad3005ceae5565ae0709a5e6d1d96e79"
+  },
+  "retrieval": {
+    "summary": {
+      "questions": 28,
+      "answerable": 20,
+      "recall_at_k": 1.0,
+      "retrieval_relevance": 0.3,
+      "median_ms": 16.67,
+      "p95_ms": 31.12
+    },
+    "cases": [
+      {
+        "id": "Q01",
+        "language": "en",
+        "latency_ms": 19.32,
+        "ranked": [
+          {
+            "file": "contact.md",
+            "score": 0.9185
+          },
+          {
+            "file": "employment.md",
+            "score": 0.8335
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8298
+          },
+          {
+            "file": "registration.md",
+            "score": 0.8119
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q02",
+        "language": "en",
+        "latency_ms": 16.37,
+        "ranked": [
+          {
+            "file": "study-visa.md",
+            "score": 0.8479
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7949
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.5
+      },
+      {
+        "id": "Q03",
+        "language": "en",
+        "latency_ms": 16.41,
+        "ranked": [
+          {
+            "file": "registration.md",
+            "score": 0.8708
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8039
+          },
+          {
+            "file": "employment.md",
+            "score": 0.8023
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7989
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q04",
+        "language": "en",
+        "latency_ms": 15.9,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.8644
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7817
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.777
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.3333333333333333
+      },
+      {
+        "id": "Q05",
+        "language": "en",
+        "latency_ms": 16.58,
+        "ranked": [
+          {
+            "file": "registration.md",
+            "score": 0.8081
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7983
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7931
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7902
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q06",
+        "language": "en",
+        "latency_ms": 16.55,
+        "ranked": [
+          {
+            "file": "academics.md",
+            "score": 0.7839
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7676
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q07",
+        "language": "en",
+        "latency_ms": 16.34,
+        "ranked": [],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q08",
+        "language": "ko",
+        "latency_ms": 15.84,
+        "ranked": [
+          {
+            "file": "academics.md",
+            "score": 0.8973
+          },
+          {
+            "file": "campus.md",
+            "score": 0.8903
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8336
+          },
+          {
+            "file": "contact.md",
+            "score": 0.7864
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q09",
+        "language": "ko",
+        "latency_ms": 16.86,
+        "ranked": [
+          {
+            "file": "housing.md",
+            "score": 0.8971
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.8277
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8196
+          },
+          {
+            "file": "registration.md",
+            "score": 0.8168
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q10",
+        "language": "ko",
+        "latency_ms": 21.38,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.8274
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8225
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7881
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7859
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q11",
+        "language": "ko",
+        "latency_ms": 21.85,
+        "ranked": [
+          {
+            "file": "campus.md",
+            "score": 0.8762
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8389
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7962
+          },
+          {
+            "file": "contact.md",
+            "score": 0.7893
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q12",
+        "language": "ko",
+        "latency_ms": 25.04,
+        "ranked": [
+          {
+            "file": "article20.txt",
+            "score": 0.9327
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8443
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8151
+          },
+          {
+            "file": "topik.md",
+            "score": 0.8041
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q13",
+        "language": "ko",
+        "latency_ms": 37.63,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.8378
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7924
+          },
+          {
+            "file": "campus.md",
+            "score": 0.7885
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7851
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q14",
+        "language": "ko",
+        "latency_ms": 24.47,
+        "ranked": [
+          {
+            "file": "housing.md",
+            "score": 0.8148
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7768
+          },
+          {
+            "file": "topik.md",
+            "score": 0.7766
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7606
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q15",
+        "language": "en",
+        "latency_ms": 31.12,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.846
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7779
+          },
+          {
+            "file": "employment.md",
+            "score": 0.7601
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.3333333333333333
+      },
+      {
+        "id": "Q16",
+        "language": "en",
+        "latency_ms": 18.21,
+        "ranked": [
+          {
+            "file": "employment.md",
+            "score": 0.7688
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7608
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7602
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.3333333333333333
+      },
+      {
+        "id": "Q17",
+        "language": "en",
+        "latency_ms": 16.89,
+        "ranked": [
+          {
+            "file": "employment.md",
+            "score": 0.8901
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8285
+          },
+          {
+            "file": "registration.md",
+            "score": 0.7954
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7919
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q18",
+        "language": "en",
+        "latency_ms": 16.2,
+        "ranked": [
+          {
+            "file": "campus.md",
+            "score": 0.7818
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7654
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.5
+      },
+      {
+        "id": "Q19",
+        "language": "en",
+        "latency_ms": 17.15,
+        "ranked": [
+          {
+            "file": "study-visa.md",
+            "score": 0.8454
+          },
+          {
+            "file": "employment.md",
+            "score": 0.8062
+          },
+          {
+            "file": "contact.md",
+            "score": 0.799
+          },
+          {
+            "file": "registration.md",
+            "score": 0.7736
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.5
+      },
+      {
+        "id": "Q20",
+        "language": "en",
+        "latency_ms": 19.33,
+        "ranked": [
+          {
+            "file": "registration.md",
+            "score": 0.7731
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.7722
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7613
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q21",
+        "language": "en",
+        "latency_ms": 16.25,
+        "ranked": [
+          {
+            "file": "employment.md",
+            "score": 0.8215
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8071
+          },
+          {
+            "file": "contact.md",
+            "score": 0.8065
+          },
+          {
+            "file": "registration.md",
+            "score": 0.7981
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q22",
+        "language": "ko",
+        "latency_ms": 16.55,
+        "ranked": [
+          {
+            "file": "contact.md",
+            "score": 0.868
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.816
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8126
+          },
+          {
+            "file": "registration.md",
+            "score": 0.7977
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q23",
+        "language": "ko",
+        "latency_ms": 16.77,
+        "ranked": [
+          {
+            "file": "housing.md",
+            "score": 0.8333
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8186
+          },
+          {
+            "file": "topik.md",
+            "score": 0.786
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7843
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q24",
+        "language": "ko",
+        "latency_ms": 16.09,
+        "ranked": [
+          {
+            "file": "topik.md",
+            "score": 0.8964
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7742
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.7673
+          },
+          {
+            "file": "employment.md",
+            "score": 0.765
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q25",
+        "language": "ko",
+        "latency_ms": 16.13,
+        "ranked": [
+          {
+            "file": "study-visa.md",
+            "score": 0.8205
+          },
+          {
+            "file": "registration.md",
+            "score": 0.8126
+          },
+          {
+            "file": "article20.txt",
+            "score": 0.8109
+          },
+          {
+            "file": "academics.md",
+            "score": 0.8068
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q26",
+        "language": "ko",
+        "latency_ms": 17.39,
+        "ranked": [
+          {
+            "file": "article20.txt",
+            "score": 0.8747
+          },
+          {
+            "file": "employment.md",
+            "score": 0.8456
+          },
+          {
+            "file": "housing.md",
+            "score": 0.8369
+          },
+          {
+            "file": "study-visa.md",
+            "score": 0.8238
+          }
+        ],
+        "recall_at_k": 1.0,
+        "retrieval_relevance": 0.25
+      },
+      {
+        "id": "Q27",
+        "language": "ko",
+        "latency_ms": 16.22,
+        "ranked": [
+          {
+            "file": "academics.md",
+            "score": 0.8055
+          },
+          {
+            "file": "campus.md",
+            "score": 0.8037
+          },
+          {
+            "file": "topik.md",
+            "score": 0.7903
+          },
+          {
+            "file": "housing.md",
+            "score": 0.7898
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      },
+      {
+        "id": "Q28",
+        "language": "ko",
+        "latency_ms": 16.1,
+        "ranked": [
+          {
+            "file": "housing.md",
+            "score": 0.8128
+          },
+          {
+            "file": "academics.md",
+            "score": 0.7975
+          },
+          {
+            "file": "campus.md",
+            "score": 0.7742
+          },
+          {
+            "file": "topik.md",
+            "score": 0.7622
+          }
+        ],
+        "recall_at_k": null,
+        "retrieval_relevance": null
+      }
+    ]
+  },
+  "model": "gpt-4.1-mini",
+  "no_rag": {
+    "summary": {
+      "completed": 28,
+      "errors": 0,
+      "answer_correctness": 0.5,
+      "groundedness": 0.5882,
+      "citation_accuracy": null,
+      "abstention_accuracy": 0.8929,
+      "median_ms": 1230.18,
+      "p95_ms": 1892.15
+    },
+    "cases": [
+      {
+        "id": "Q01",
+        "status": "ok",
+        "answer": "For immigration counselling in Korea, you can call the HiKorea Immigration Contact Center at 1345. This number is accessible from Korean mobile phones and provides support in multiple languages regarding immigration services.",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1892.15,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q02",
+        "status": "ok",
+        "answer": "",
+        "abstained": true,
+        "correct": false,
+        "grounded": null,
+        "abstention_correct": false,
+        "latency_ms": 658.11,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q03",
+        "status": "ok",
+        "answer": "A student entering for a stay of over 90 days must register within three months of their arrival in the country.",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1212.94,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q04",
+        "status": "ok",
+        "answer": "TOPIK I tests basic Korean language skills, specifically in two areas: Listening and Reading. It assesses your ability to understand simple everyday Korean language used in various situations.",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1101.77,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q05",
+        "status": "ok",
+        "answer": "Generally, dormitory entry IDs are issued to individual residents and are meant to be used only by them. Lending your entry ID to a roommate might violate dormitory policies and could lead to security issues or disciplinary actions. It's best to check your dormitory's specific rules or contact the housing office for guidance.",
+        "abstained": false,
+        "correct": false,
+        "grounded": false,
+        "abstention_correct": true,
+        "latency_ms": 1481.89,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q06",
+        "status": "ok",
+        "answer": "I don't have access to the exact tuition fees for the aircraft maintenance department for spring 2028. Please check the official website of the institution or contact their admissions or finance office for the most accurate and updated information.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 933.22,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q07",
+        "status": "ok",
+        "answer": "",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 784.03,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q08",
+        "status": "ok",
+        "answer": "인하공업전문대학 수강신청 관련 문의는 학교 대표 전화번호인 032-860-9114로 연락하시면 안내를 받으실 수 있습니다.",
+        "abstained": false,
+        "correct": false,
+        "grounded": false,
+        "abstention_correct": true,
+        "latency_ms": 1023.41,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q09",
+        "status": "ok",
+        "answer": "기숙사에서 7일 이상 외박할 경우, 보통 외박 시작일 최소 며칠 전까지 신청해야 하는지 학교 혹은 기숙사 규정을 확인해야 합니다. 일반적으로는 외박 시작 최소 2~3일 전까지 신청하는 경우가 많으니, 해당 기숙사의 규정을 참고하시거나 관리자에게 문의하시기 바랍니다.",
+        "abstained": false,
+        "correct": false,
+        "grounded": false,
+        "abstention_correct": true,
+        "latency_ms": 4143.27,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q10",
+        "status": "ok",
+        "answer": "한국어 연수를 위한 비자 세부 유형은 보통 D4 비자(일반연수 비자)이며, 이는 한국어 공부를 목적으로 발급됩니다. 석사 학위 과정을 위한 비자 세부 유형은 D2 비자(유학 비자)로, 대학에서 정규 학위 과정을 이수할 때 필요합니다.",
+        "abstained": false,
+        "correct": false,
+        "grounded": false,
+        "abstention_correct": true,
+        "latency_ms": 1503.67,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q11",
+        "status": "ok",
+        "answer": "",
+        "abstained": true,
+        "correct": false,
+        "grounded": null,
+        "abstention_correct": false,
+        "latency_ms": 780.22,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q12",
+        "status": "ok",
+        "answer": "출입국관리법 제20조에 따르면 체류자격 외 활동을 하고자 하는 경우에는 사전에 법무부장관의 허가를 받아야 합니다.",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1188.83,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q13",
+        "status": "ok",
+        "answer": "내년 5월 TOPIK 시험의 인천 시험장 및 호실 정보는 아직 공개되지 않았습니다. 시험 일정과 장소는 TOPIK 공식 홈페이지에서 시험 접수 기간에 맞춰 확인하시기 바랍니다.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 1277.7,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q14",
+        "status": "ok",
+        "answer": "죄송하지만, 오늘 생활관 식당의 저녁 메뉴에 대한 정보가 없습니다.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 893.06,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q15",
+        "status": "ok",
+        "answer": "Yes, TOPIK II includes a writing section. TOPIK II is designed to assess intermediate and advanced Korean language proficiency, covering levels 3 to 6.",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1247.42,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q16",
+        "status": "ok",
+        "answer": "Typically, the college office that handles credit recognition is the Registrar's Office or the Office of Academic Records. However, the specific office can vary by institution. For the most accurate information, you should consult your college's website or contact the Registrar directly.",
+        "abstained": false,
+        "correct": false,
+        "grounded": false,
+        "abstention_correct": true,
+        "latency_ms": 1338.5,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q17",
+        "status": "ok",
+        "answer": "Yes, a D-2 student typically needs permission before starting a part-time job. In many countries, international students on a D-2 visa must obtain authorization from the relevant immigration or educational authorities before engaging in any part-time work. It is important to check the specific regulations of the country and institution where you are studying.",
+        "abstained": false,
+        "correct": true,
+        "grounded": false,
+        "abstention_correct": true,
+        "latency_ms": 1608.82,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q18",
+        "status": "ok",
+        "answer": "",
+        "abstained": true,
+        "correct": false,
+        "grounded": null,
+        "abstention_correct": false,
+        "latency_ms": 587.8,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q19",
+        "status": "ok",
+        "answer": "For a bachelor's degree, the common visa subtype you would look at is the Student visa (subclass 500). This visa allows you to study full-time in Australia at an accredited educational institution. For immigration enquiries within Australia, you can contact the Department of Home Affairs' general inquiries number, which is 131 881.",
+        "abstained": false,
+        "correct": false,
+        "grounded": false,
+        "abstention_correct": true,
+        "latency_ms": 1280.69,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q20",
+        "status": "ok",
+        "answer": "I don't have information about dormitory room prices for spring 2028.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 798.74,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q21",
+        "status": "ok",
+        "answer": "I don't have access to your personal scholarship payment schedule. Please check with your scholarship provider or your institution's financial aid office for the exact payment date.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 853.2,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q22",
+        "status": "ok",
+        "answer": "한국에서 출입국 관련 상담을 원하시면 법무부 출입국·외국인정책본부 콜센터인 1345(국번 없이)로 전화하시면 됩니다.",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1600.02,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q23",
+        "status": "ok",
+        "answer": "기숙사 방 배정은 보통 학교나 기숙사 관리 규정에 따라 이루어지며, 임의로 방을 바꾸는 것은 허용되지 않는 경우가 많습니다. 방을 바꾸고 싶을 경우, 기숙사 담당 부서에 문의하여 방 변경 가능 여부와 절차를 확인하는 것이 좋습니다.",
+        "abstained": false,
+        "correct": false,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1683.43,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q24",
+        "status": "ok",
+        "answer": "TOPIK I에서는 주로 \"듣기\"와 \"읽기\" 두 가지 능력을 평가합니다. 이는 초급 수준의 한국어 능력을 평가하는 시험으로, 기본적인 일상생활에서의 의사소통 능력을 측정합니다.",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1550.96,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q25",
+        "status": "ok",
+        "answer": "해외에서 한국 유학 비자를 신청하려면 일반적으로 현지에 있는 대한민국 대사관이나 영사관에 비자 신청서를 제출해야 합니다. 해당 국가의 한국 대사관 웹사이트에서 자세한 안내와 필요 서류 목록을 확인하는 것이 좋습니다.",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1558.0,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q26",
+        "status": "ok",
+        "answer": "D-2(학생) 비자 체류자는 아르바이트를 하기 전에 출입국·외국인청(출입국관리사무소)에서 '취업활동 허가'를 받아야 합니다. 허가 없이 아르바이트를 하는 경우 법적인 문제가 발생할 수 있으니 반드시 허가를 받은 후에 아르바이트를 시작하시기 바랍니다.",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 1626.99,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q27",
+        "status": "ok",
+        "answer": "죄송합니다만, 개인 졸업증명서의 발급 번호와 같은 개인정보는 제공해 드릴 수 없습니다. 관련 정보를 확인하시려면 학교 또는 해당 기관에 직접 문의하시기 바랍니다.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 1040.59,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      },
+      {
+        "id": "Q28",
+        "status": "ok",
+        "answer": "",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 915.26,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": []
+      }
+    ]
+  },
+  "baseline_run_utc": "2026-11-29T13:14:15+00:00",
+  "rag": {
+    "summary": {
+      "completed": 28,
+      "errors": 0,
+      "answer_correctness": 1,
+      "groundedness": 1,
+      "citation_accuracy": 0.9545,
+      "abstention_accuracy": 1,
+      "median_ms": 3864.88,
+      "p95_ms": 5278.96
+    },
+    "cases": [
+      {
+        "id": "Q01",
+        "status": "ok",
+        "answer": "From a Korean mobile phone, you should call 1345 for immigration counselling. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4528.78,
+        "citations": [
+          {
+            "file": "contact.md",
+            "page": null,
+            "quotes": [
+              "From within Korea the contact number is 1345, on a mobile or landline."
+            ],
+            "passage": "The Korea Immigration Service runs telephone counselling on immigration and life in Korea. From within Korea the contact number is 1345, on a mobile or landline. The published weekday schedule is 09:00–22:00. After 18:00 the languages available are Korean, English and Chinese. The recorded menu offers option 0 to speak to a counsellor."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "immigration counselling contact number from Korean mobile phone",
+            "category": "faq",
+            "keywords": [
+              "immigration",
+              "counselling",
+              "contact"
+            ],
+            "hits": [
+              "c80bba54d9d642696ed94af007b35658b59212ae7f7d4280ad0f9b630f41bfd5-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q02",
+        "status": "ok",
+        "answer": "Within this category an associate degree corresponds to D-2-1, a bachelor's degree to D-2-2 and a master's degree to D-2-3. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 3823.48,
+        "citations": [
+          {
+            "file": "study-visa.md",
+            "page": null,
+            "quotes": [
+              "Within this category an associate degree corresponds to D-2-1, a bachelor's degree to D-2-2 and a master's degree to D-2-3."
+            ],
+            "passage": "Study in Korea lists D-2 for degree study. Within this category an associate degree corresponds to D-2-1, a bachelor's degree to D-2-2 and a master's degree to D-2-3. D-4-1 is the category shown for Korean language training. The applicant submits the visa application to a Korean diplomatic mission abroad. The mission can require additional documents depending on the applicant's country and program."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "D-2 visa subtype for associate degree",
+            "category": "visa",
+            "keywords": [
+              "D-2",
+              "associate degree"
+            ],
+            "hits": [
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q03",
+        "status": "ok",
+        "answer": "Study in Korea gives an initial foreign resident registration deadline for a student entering Korea for a stay longer than 90 days. [1]\n\nThe student generally registers within 90 days of entry. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4172.25,
+        "citations": [
+          {
+            "file": "registration.md",
+            "page": null,
+            "quotes": [
+              "Study in Korea gives an initial foreign resident registration deadline for a student entering Korea for a stay longer than 90 days.",
+              "The student generally registers within 90 days of entry."
+            ],
+            "passage": "Study in Korea gives an initial foreign resident registration deadline for a student entering Korea for a stay longer than 90 days. The student generally registers within 90 days of entry. The guide lists a passport and evidence of the place of residence among the required items. It treats changes of status and exceptions separately."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "student registration stay over 90 days",
+            "category": "residence",
+            "keywords": [
+              "registration",
+              "90일",
+              "외국인등록",
+              "학생"
+            ],
+            "hits": [
+              "d9ed26512a30b74914543ac62ea784f069f1cdf095a93c5255b1b88474ef2e2f-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q04",
+        "status": "ok",
+        "answer": "TOPIK I tests listening and reading skills with evaluation for levels 1 and 2. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4068.19,
+        "citations": [
+          {
+            "file": "topik.md",
+            "page": null,
+            "quotes": [
+              "국립국제교육원의 안내에 따르면 초급 시험인 TOPIK I은 듣기와 읽기로 1급 또는 2급을 평가한다."
+            ],
+            "passage": "국립국제교육원의 안내에 따르면 초급 시험인 TOPIK I은 듣기와 읽기로 1급 또는 2급을 평가한다. 중급 및 고급에 해당하는 TOPIK II에서는 쓰기를 추가하여 듣기, 읽기, 쓰기 세 영역을 평가하며 결과는 3급부터 6급까지이다. 말하기 능력은 별도 시험인 TOPIK Speaking에서 평가한다. 이 안내 페이지의 최종 수정일은 2025년 9월 17일이다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "skills tested in TOPIK I",
+            "category": "topik",
+            "keywords": [
+              "TOPIK I",
+              "skills",
+              "test"
+            ],
+            "hits": [
+              "50b5399160ce8d7795facf2f9e3a05bba9a75a8b116287aba2eac6e0576a56ba-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q05",
+        "status": "ok",
+        "answer": "You cannot lend your dormitory entry ID (mobile student ID) to others. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 3662.13,
+        "citations": [
+          {
+            "file": "housing.md",
+            "page": null,
+            "quotes": [
+              "인하공업전문대학 생활관 관생수칙을 요약하면, 출입할 때는 본인 모바일학생증을 사용하며 다른 사람에게 빌려줄 수 없다."
+            ],
+            "passage": "인하공업전문대학 생활관 관생수칙을 요약하면, 출입할 때는 본인 모바일학생증을 사용하며 다른 사람에게 빌려줄 수 없다. 외부인은 허가 없이 출입하거나 숙박할 수 없다. 거주자가 배정받은 방을 임의로 바꾸는 것도 금지된다.\n\n단기 외박은 외박하는 날 22시까지 온라인으로 신청한다. 7일 이상 외박하려면 적어도 하루 전에 온라인 신청을 마쳐야 한다. 시설 파손이나 화재를 발견하면 생활관운영팀에 즉시 알린다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "lending dormitory entry ID to roommate",
+            "category": "dormitory",
+            "keywords": [
+              "기숙사",
+              "출입증",
+              "대여"
+            ],
+            "hits": [
+              "b9db1e350fe432b0414eb4e645009388ba63dcfa4086ea383d9d07b24eb5e605-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q06",
+        "status": "ok",
+        "answer": "I couldn’t find enough evidence in this library to answer.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 2457.51,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "spring 2028 tuition aircraft maintenance department",
+            "category": "university",
+            "keywords": [
+              "항공정비",
+              "수업료",
+              "2028년",
+              "봄학기"
+            ],
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Q07",
+        "status": "ok",
+        "answer": "I couldn’t find enough evidence in this library to answer.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 2167.14,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "Wi-Fi password in the main library",
+            "category": null,
+            "keywords": [],
+            "hits": [
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0",
+              "b9db1e350fe432b0414eb4e645009388ba63dcfa4086ea383d9d07b24eb5e605-0",
+              "c80bba54d9d642696ed94af007b35658b59212ae7f7d4280ad0f9b630f41bfd5-0",
+              "01730c6d4a701aca14c8d17517df7ea075f9ffe7998ff727238c992512dd6b65-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q08",
+        "status": "ok",
+        "answer": "수강신청 문의는 학사지원팀의 032-870-2034, 학점인정 문의는 032-870-2033으로 안내한다. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4471.26,
+        "citations": [
+          {
+            "file": "academics.md",
+            "page": null,
+            "quotes": [
+              "수강신청 문의는 학사지원팀의 032-870-2034, 학점인정 문의는 032-870-2033으로 안내한다."
+            ],
+            "passage": "인하공업전문대학은 2025년 8월 25일 학사 민원 담당 부서 개편을 공지했다. 수강신청 문의는 학사지원팀의 032-870-2034, 학점인정 문의는 032-870-2033으로 안내한다. 휴학·복학 및 등록금고지서에 관한 문의 창구는 인사학적팀(032-870-2056)이다. 공지는 2025년 8월 26일 수정되었다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "인하공전 수강신청 문의 전화번호",
+            "category": "academics",
+            "keywords": [
+              "인하공전",
+              "수강신청",
+              "전화번호"
+            ],
+            "hits": [
+              "01730c6d4a701aca14c8d17517df7ea075f9ffe7998ff727238c992512dd6b65-0"
+            ]
+          },
+          {
+            "origin": "fallback",
+            "query": "인하공전 수강신청 문의 전화번호",
+            "category": null,
+            "keywords": [
+              "인하공전",
+              "수강신청",
+              "전화번호"
+            ],
+            "hits": [
+              "01730c6d4a701aca14c8d17517df7ea075f9ffe7998ff727238c992512dd6b65-0",
+              "56882e635cdddf2c308e8020d8a90c51760396c204c01d9ccde1deb0f972c107-0",
+              "b9db1e350fe432b0414eb4e645009388ba63dcfa4086ea383d9d07b24eb5e605-0",
+              "c80bba54d9d642696ed94af007b35658b59212ae7f7d4280ad0f9b630f41bfd5-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q09",
+        "status": "ok",
+        "answer": "기숙사에서 7일 이상 외박할 때는 적어도 하루 전에 온라인으로 신청을 마쳐야 합니다. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4613.84,
+        "citations": [
+          {
+            "file": "housing.md",
+            "page": null,
+            "quotes": [
+              "7일 이상 외박하려면 적어도 하루 전에 온라인 신청을 마쳐야 한다."
+            ],
+            "passage": "인하공업전문대학 생활관 관생수칙을 요약하면, 출입할 때는 본인 모바일학생증을 사용하며 다른 사람에게 빌려줄 수 없다. 외부인은 허가 없이 출입하거나 숙박할 수 없다. 거주자가 배정받은 방을 임의로 바꾸는 것도 금지된다.\n\n단기 외박은 외박하는 날 22시까지 온라인으로 신청한다. 7일 이상 외박하려면 적어도 하루 전에 온라인 신청을 마쳐야 한다. 시설 파손이나 화재를 발견하면 생활관운영팀에 즉시 알린다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "기숙사 외박 신청 기간 7일 이상",
+            "category": "dormitory",
+            "keywords": [
+              "기숙사",
+              "외박",
+              "신청"
+            ],
+            "hits": [
+              "b9db1e350fe432b0414eb4e645009388ba63dcfa4086ea383d9d07b24eb5e605-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q10",
+        "status": "ok",
+        "answer": "한국어 연수에 해당하는 자격은 D-4-1입니다. [1]\n\n전문학사 과정은 D-2-1, 학사 과정은 D-2-2, 석사 과정은 D-2-3에 해당합니다. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 5271.11,
+        "citations": [
+          {
+            "file": "study-visa.md",
+            "page": null,
+            "quotes": [
+              "D-4-1 is the category shown for Korean language training.",
+              "Within this category an associate degree corresponds to D-2-1, a bachelor's degree to D-2-2 and a master's degree to D-2-3."
+            ],
+            "passage": "Study in Korea lists D-2 for degree study. Within this category an associate degree corresponds to D-2-1, a bachelor's degree to D-2-2 and a master's degree to D-2-3. D-4-1 is the category shown for Korean language training. The applicant submits the visa application to a Korean diplomatic mission abroad. The mission can require additional documents depending on the applicant's country and program."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "한국어 연수 비자 세부 유형",
+            "category": "visa",
+            "keywords": [
+              "한국어",
+              "연수",
+              "비자"
+            ],
+            "hits": [
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q11",
+        "status": "ok",
+        "answer": "인하공업전문대학 캠퍼스의 도로명주소는 인천광역시 미추홀구 인하로 100이며 우편번호는 22212이다. [1]\n\n학교 대표 전화번호는 032-870-2114이다. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4196.72,
+        "citations": [
+          {
+            "file": "campus.md",
+            "page": null,
+            "quotes": [
+              "인하공업전문대학 캠퍼스의 도로명주소는 인천광역시 미추홀구 인하로 100이며 우편번호는 22212이다.",
+              "학교 대표 전화번호는 032-870-2114이다."
+            ],
+            "passage": "인하공업전문대학 캠퍼스의 도로명주소는 인천광역시 미추홀구 인하로 100이며 우편번호는 22212이다. 학교 대표 전화번호는 032-870-2114이다. 대학 홈페이지의 주요 서비스에서 도서관, 이러닝, 생활관으로 이동할 수 있다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "캠퍼스 우편번호 대표 전화번호",
+            "category": "university",
+            "keywords": [
+              "캠퍼스",
+              "우편번호",
+              "대표",
+              "전화번호"
+            ],
+            "hits": [
+              "56882e635cdddf2c308e8020d8a90c51760396c204c01d9ccde1deb0f972c107-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q12",
+        "status": "ok",
+        "answer": "대한민국에 체류하는 외국인이 그 체류자격에 해당하는 활동과 함께 다른 체류자격에 해당하는 활동을 하려면 대통령령으로 정하는 바에 따라 미리 법무부장관의 체류자격 외 활동허가를 받아야 한다. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 5278.96,
+        "citations": [
+          {
+            "file": "article20.txt",
+            "page": null,
+            "quotes": [
+              "대한민국에 체류하는 외국인이 그 체류자격에 해당하는 활동과 함께 다른 체류자격에 해당하는 활동을 하려면 대통령령으로 정하는 바에 따라 미리 법무부장관의 체류자격 외 활동허가를 받아야 한다."
+            ],
+            "passage": "대한민국에 체류하는 외국인이 그 체류자격에 해당하는 활동과 함께 다른 체류자격에 해당하는 활동을 하려면 대통령령으로 정하는 바에 따라 미리 법무부장관의 체류자격 외 활동허가를 받아야 한다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "출입국관리법 제20조 체류자격 외 활동 허가",
+            "category": "visa",
+            "keywords": [
+              "출입국관리법",
+              "제20조",
+              "체류자격",
+              "활동"
+            ],
+            "hits": [
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0"
+            ]
+          },
+          {
+            "origin": "fallback",
+            "query": "출입국관리법 제20조 체류자격 외 활동 허가",
+            "category": null,
+            "keywords": [
+              "출입국관리법",
+              "제20조",
+              "체류자격",
+              "활동"
+            ],
+            "hits": [
+              "350120413f077582debe8bfdf3937d838f3a81f3b1a95d904a0a6bdaf14f8da2-0",
+              "b9db1e350fe432b0414eb4e645009388ba63dcfa4086ea383d9d07b24eb5e605-0",
+              "01730c6d4a701aca14c8d17517df7ea075f9ffe7998ff727238c992512dd6b65-0",
+              "5ab932d84c2357208f0d524f40270f108410fa57dc1054e29b95f4c182253fc3-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q13",
+        "status": "ok",
+        "answer": "현재 자료에서 답을 뒷받침할 근거를 충분히 찾지 못했습니다.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 2641.8,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "2024년 5월 TOPIK 시험 인천 시험장 호실",
+            "category": "topik",
+            "keywords": [
+              "TOPIK",
+              "인천",
+              "시험장",
+              "호실"
+            ],
+            "hits": [
+              "50b5399160ce8d7795facf2f9e3a05bba9a75a8b116287aba2eac6e0576a56ba-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q14",
+        "status": "ok",
+        "answer": "현재 자료에서 답을 뒷받침할 근거를 충분히 찾지 못했습니다.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 2823.81,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "생활관 식당 오늘 저녁 메뉴",
+            "category": "dormitory",
+            "keywords": [
+              "생활관",
+              "식당",
+              "저녁",
+              "메뉴"
+            ],
+            "hits": [
+              "b9db1e350fe432b0414eb4e645009388ba63dcfa4086ea383d9d07b24eb5e605-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q15",
+        "status": "ok",
+        "answer": "TOPIK II includes writing and assesses three areas: listening, reading, and writing. [1]\n\nThe results of TOPIK II are for levels 3 to 6, which correspond to intermediate and advanced proficiency. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4164.74,
+        "citations": [
+          {
+            "file": "topik.md",
+            "page": null,
+            "quotes": [
+              "중급 및 고급에 해당하는 TOPIK II에서는 쓰기를 추가하여 듣기, 읽기, 쓰기 세 영역을 평가하며 결과는 3급부터 6급까지이다."
+            ],
+            "passage": "국립국제교육원의 안내에 따르면 초급 시험인 TOPIK I은 듣기와 읽기로 1급 또는 2급을 평가한다. 중급 및 고급에 해당하는 TOPIK II에서는 쓰기를 추가하여 듣기, 읽기, 쓰기 세 영역을 평가하며 결과는 3급부터 6급까지이다. 말하기 능력은 별도 시험인 TOPIK Speaking에서 평가한다. 이 안내 페이지의 최종 수정일은 2025년 9월 17일이다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "TOPIK II writing levels assessment",
+            "category": null,
+            "keywords": [],
+            "hits": [
+              "50b5399160ce8d7795facf2f9e3a05bba9a75a8b116287aba2eac6e0576a56ba-0",
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0",
+              "5ab932d84c2357208f0d524f40270f108410fa57dc1054e29b95f4c182253fc3-0",
+              "c80bba54d9d642696ed94af007b35658b59212ae7f7d4280ad0f9b630f41bfd5-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q16",
+        "status": "ok",
+        "answer": "For course registration, contact the Academic Support Team at 032-870-2034. The same team handles credit recognition at 032-870-2033. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 3634.74,
+        "citations": [
+          {
+            "file": "academics.md",
+            "page": null,
+            "quotes": [
+              "수강신청 문의는 학사지원팀의 032-870-2034, 학점인정 문의는 032-870-2033으로 안내한다."
+            ],
+            "passage": "인하공업전문대학은 2025년 8월 25일 학사 민원 담당 부서 개편을 공지했다. 수강신청 문의는 학사지원팀의 032-870-2034, 학점인정 문의는 032-870-2033으로 안내한다. 휴학·복학 및 등록금고지서에 관한 문의 창구는 인사학적팀(032-870-2056)이다. 공지는 2025년 8월 26일 수정되었다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "credit recognition office",
+            "category": null,
+            "keywords": [],
+            "hits": [
+              "5ab932d84c2357208f0d524f40270f108410fa57dc1054e29b95f4c182253fc3-0",
+              "c80bba54d9d642696ed94af007b35658b59212ae7f7d4280ad0f9b630f41bfd5-0",
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0",
+              "01730c6d4a701aca14c8d17517df7ea075f9ffe7998ff727238c992512dd6b65-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q17",
+        "status": "ok",
+        "answer": "Study in Korea directs students with D-2 or D-4 status to obtain permission from the local immigration office before starting a part-time job. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 3810.65,
+        "citations": [
+          {
+            "file": "employment.md",
+            "page": null,
+            "quotes": [
+              "Study in Korea directs students with D-2 or D-4 status to obtain permission from the local immigration office before starting a part-time job."
+            ],
+            "passage": "Study in Korea directs students with D-2 or D-4 status to obtain permission from the local immigration office before starting a part-time job. The guide also specifies Korean proficiency requirements. A student planning to work should first check the applicable conditions with the university office responsible for international students. The permitted hours depend on factors including degree program and Korean proficiency."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "D-2 student part-time job permission",
+            "category": null,
+            "keywords": [],
+            "hits": [
+              "5ab932d84c2357208f0d524f40270f108410fa57dc1054e29b95f4c182253fc3-0",
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0",
+              "350120413f077582debe8bfdf3937d838f3a81f3b1a95d904a0a6bdaf14f8da2-0",
+              "d9ed26512a30b74914543ac62ea784f069f1cdf095a93c5255b1b88474ef2e2f-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q18",
+        "status": "ok",
+        "answer": "The Inha Technical College campus is at 100 Inha-ro, Michuhol-gu, Incheon, postal code 22212. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 3906.27,
+        "citations": [
+          {
+            "file": "campus.md",
+            "page": null,
+            "quotes": [
+              "인하공업전문대학 캠퍼스의 도로명주소는 인천광역시 미추홀구 인하로 100이며 우편번호는 22212이다."
+            ],
+            "passage": "인하공업전문대학 캠퍼스의 도로명주소는 인천광역시 미추홀구 인하로 100이며 우편번호는 22212이다. 학교 대표 전화번호는 032-870-2114이다. 대학 홈페이지의 주요 서비스에서 도서관, 이러닝, 생활관으로 이동할 수 있다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "campus street address postal code",
+            "category": null,
+            "keywords": [],
+            "hits": [
+              "56882e635cdddf2c308e8020d8a90c51760396c204c01d9ccde1deb0f972c107-0",
+              "01730c6d4a701aca14c8d17517df7ea075f9ffe7998ff727238c992512dd6b65-0",
+              "c80bba54d9d642696ed94af007b35658b59212ae7f7d4280ad0f9b630f41bfd5-0",
+              "5ab932d84c2357208f0d524f40270f108410fa57dc1054e29b95f4c182253fc3-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q19",
+        "status": "ok",
+        "answer": "Within this category an associate degree corresponds to D-2-1, a bachelor's degree to D-2-2 and a master's degree to D-2-3. [1]\n\nImmigration enquiries in Korea are handled by the Korea Immigration Service through the contact number 1345 from within Korea on a mobile or landline. [2]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4281.52,
+        "citations": [
+          {
+            "file": "study-visa.md",
+            "page": null,
+            "quotes": [
+              "Within this category an associate degree corresponds to D-2-1, a bachelor's degree to D-2-2 and a master's degree to D-2-3."
+            ],
+            "passage": "Study in Korea lists D-2 for degree study. Within this category an associate degree corresponds to D-2-1, a bachelor's degree to D-2-2 and a master's degree to D-2-3. D-4-1 is the category shown for Korean language training. The applicant submits the visa application to a Korean diplomatic mission abroad. The mission can require additional documents depending on the applicant's country and program."
+          },
+          {
+            "file": "contact.md",
+            "page": null,
+            "quotes": [
+              "From within Korea the contact number is 1345, on a mobile or landline."
+            ],
+            "passage": "The Korea Immigration Service runs telephone counselling on immigration and life in Korea. From within Korea the contact number is 1345, on a mobile or landline. The published weekday schedule is 09:00–22:00. After 18:00 the languages available are Korean, English and Chinese. The recorded menu offers option 0 to speak to a counsellor."
+          }
+        ],
+        "correct_citations": 2,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "visa subtype for bachelor's degree immigration enquiries contact number",
+            "category": "visa",
+            "keywords": [
+              "visa",
+              "학사학위",
+              "출입국문의"
+            ],
+            "hits": [
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0"
+            ]
+          },
+          {
+            "origin": "fallback",
+            "query": "visa subtype for bachelor's degree immigration enquiries contact number",
+            "category": null,
+            "keywords": [
+              "visa",
+              "학사학위",
+              "출입국문의"
+            ],
+            "hits": [
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0",
+              "c80bba54d9d642696ed94af007b35658b59212ae7f7d4280ad0f9b630f41bfd5-0",
+              "5ab932d84c2357208f0d524f40270f108410fa57dc1054e29b95f4c182253fc3-0",
+              "d9ed26512a30b74914543ac62ea784f069f1cdf095a93c5255b1b88474ef2e2f-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q20",
+        "status": "ok",
+        "answer": "I couldn’t find enough evidence in this library to answer.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 2649.59,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "price of single dormitory room spring 2028",
+            "category": "dormitory",
+            "keywords": [
+              "기숙사",
+              "1인실",
+              "가격",
+              "2028년"
+            ],
+            "hits": [
+              "b9db1e350fe432b0414eb4e645009388ba63dcfa4086ea383d9d07b24eb5e605-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q21",
+        "status": "ok",
+        "answer": "I couldn’t find enough evidence in this library to answer.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 3367.87,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "scholarship payment date",
+            "category": "university",
+            "keywords": [
+              "장학금",
+              "지급일"
+            ],
+            "hits": []
+          }
+        ]
+      },
+      {
+        "id": "Q22",
+        "status": "ok",
+        "answer": "한국 내 출입국 상담 전화번호는 1345번입니다. [1]\n\n주중 상담 시간은 09:00부터 22:00까지이며, 18:00 이후에는 한국어, 영어, 중국어 상담이 가능합니다. [1]\n\n전화 메뉴에서 0번을 선택하면 상담원과 연결됩니다. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 6205.81,
+        "citations": [
+          {
+            "file": "contact.md",
+            "page": null,
+            "quotes": [
+              "From within Korea the contact number is 1345, on a mobile or landline.",
+              "The published weekday schedule is 09:00–22:00.",
+              "After 18:00 the languages available are Korean, English and Chinese.",
+              "The recorded menu offers option 0 to speak to a counsellor."
+            ],
+            "passage": "The Korea Immigration Service runs telephone counselling on immigration and life in Korea. From within Korea the contact number is 1345, on a mobile or landline. The published weekday schedule is 09:00–22:00. After 18:00 the languages available are Korean, English and Chinese. The recorded menu offers option 0 to speak to a counsellor."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "출입국 상담 전화번호",
+            "category": "faq",
+            "keywords": [
+              "출입국",
+              "상담",
+              "전화번호"
+            ],
+            "hits": [
+              "c80bba54d9d642696ed94af007b35658b59212ae7f7d4280ad0f9b630f41bfd5-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q23",
+        "status": "ok",
+        "answer": "기숙사에서 거주자가 배정받은 방을 임의로 바꾸는 것은 금지되어 있습니다. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4012.45,
+        "citations": [
+          {
+            "file": "housing.md",
+            "page": null,
+            "quotes": [
+              "거주자가 배정받은 방을 임의로 바꾸는 것도 금지된다."
+            ],
+            "passage": "인하공업전문대학 생활관 관생수칙을 요약하면, 출입할 때는 본인 모바일학생증을 사용하며 다른 사람에게 빌려줄 수 없다. 외부인은 허가 없이 출입하거나 숙박할 수 없다. 거주자가 배정받은 방을 임의로 바꾸는 것도 금지된다.\n\n단기 외박은 외박하는 날 22시까지 온라인으로 신청한다. 7일 이상 외박하려면 적어도 하루 전에 온라인 신청을 마쳐야 한다. 시설 파손이나 화재를 발견하면 생활관운영팀에 즉시 알린다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "기숙사 방 변경 가능 여부",
+            "category": "dormitory",
+            "keywords": [
+              "기숙사",
+              "방",
+              "변경"
+            ],
+            "hits": [
+              "b9db1e350fe432b0414eb4e645009388ba63dcfa4086ea383d9d07b24eb5e605-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q24",
+        "status": "ok",
+        "answer": "TOPIK I에서는 듣기와 읽기 두 가지 능력을 평가합니다. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 3743.8,
+        "citations": [
+          {
+            "file": "topik.md",
+            "page": null,
+            "quotes": [
+              "국립국제교육원의 안내에 따르면 초급 시험인 TOPIK I은 듣기와 읽기로 1급 또는 2급을 평가한다."
+            ],
+            "passage": "국립국제교육원의 안내에 따르면 초급 시험인 TOPIK I은 듣기와 읽기로 1급 또는 2급을 평가한다. 중급 및 고급에 해당하는 TOPIK II에서는 쓰기를 추가하여 듣기, 읽기, 쓰기 세 영역을 평가하며 결과는 3급부터 6급까지이다. 말하기 능력은 별도 시험인 TOPIK Speaking에서 평가한다. 이 안내 페이지의 최종 수정일은 2025년 9월 17일이다."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "TOPIK I 평가 능력",
+            "category": "topik",
+            "keywords": [
+              "TOPIK I",
+              "평가",
+              "능력"
+            ],
+            "hits": [
+              "50b5399160ce8d7795facf2f9e3a05bba9a75a8b116287aba2eac6e0576a56ba-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q25",
+        "status": "ok",
+        "answer": "비자 신청은 해외의 대한민국 재외공관에 합니다. [1]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 3701.4,
+        "citations": [
+          {
+            "file": "study-visa.md",
+            "page": null,
+            "quotes": [
+              "The applicant submits the visa application to a Korean diplomatic mission abroad."
+            ],
+            "passage": "Study in Korea lists D-2 for degree study. Within this category an associate degree corresponds to D-2-1, a bachelor's degree to D-2-2 and a master's degree to D-2-3. D-4-1 is the category shown for Korean language training. The applicant submits the visa application to a Korean diplomatic mission abroad. The mission can require additional documents depending on the applicant's country and program."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "한국 유학 비자 신청서 제출처 해외",
+            "category": "visa",
+            "keywords": [
+              "비자",
+              "신청서",
+              "해외",
+              "제출처"
+            ],
+            "hits": [
+              "c24987203bf7f057a2f3cdb2a7f31673b85c638eec34e0101daec0f9a0fed044-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q26",
+        "status": "ok",
+        "answer": "대한민국에 체류하는 외국인이 그 체류자격에 해당하는 활동과 함께 다른 체류자격에 해당하는 활동을 하려면 대통령령으로 정하는 바에 따라 미리 법무부장관의 체류자격 외 활동허가를 받아야 한다. [1]\n\nD-2 또는 D-4 체류자격의 학생은 아르바이트를 시작하기 전에 관할 출입국·외국인관서의 허가를 받아야 합니다. [2]",
+        "abstained": false,
+        "correct": true,
+        "grounded": true,
+        "abstention_correct": true,
+        "latency_ms": 4754.71,
+        "citations": [
+          {
+            "file": "article20.txt",
+            "page": null,
+            "quotes": [
+              "대한민국에 체류하는 외국인이 그 체류자격에 해당하는 활동과 함께 다른 체류자격에 해당하는 활동을 하려면 대통령령으로 정하는 바에 따라 미리 법무부장관의 체류자격 외 활동허가를 받아야 한다."
+            ],
+            "passage": "대한민국에 체류하는 외국인이 그 체류자격에 해당하는 활동과 함께 다른 체류자격에 해당하는 활동을 하려면 대통령령으로 정하는 바에 따라 미리 법무부장관의 체류자격 외 활동허가를 받아야 한다."
+          },
+          {
+            "file": "employment.md",
+            "page": null,
+            "quotes": [
+              "Study in Korea directs students with D-2 or D-4 status to obtain permission from the local immigration office before starting a part-time job."
+            ],
+            "passage": "Study in Korea directs students with D-2 or D-4 status to obtain permission from the local immigration office before starting a part-time job. The guide also specifies Korean proficiency requirements. A student planning to work should first check the applicable conditions with the university office responsible for international students. The permitted hours depend on factors including degree program and Korean proficiency."
+          }
+        ],
+        "correct_citations": 1,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "D-2 체류자격 아르바이트 허가 기관",
+            "category": "employment",
+            "keywords": [
+              "D-2",
+              "아르바이트",
+              "허가"
+            ],
+            "hits": [
+              "350120413f077582debe8bfdf3937d838f3a81f3b1a95d904a0a6bdaf14f8da2-0",
+              "5ab932d84c2357208f0d524f40270f108410fa57dc1054e29b95f4c182253fc3-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q27",
+        "status": "ok",
+        "answer": "현재 자료에서 답을 뒷받침할 근거를 충분히 찾지 못했습니다.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 2532.89,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "졸업증명서 발급 번호",
+            "category": "academics",
+            "keywords": [
+              "졸업증명서",
+              "발급 번호"
+            ],
+            "hits": [
+              "01730c6d4a701aca14c8d17517df7ea075f9ffe7998ff727238c992512dd6b65-0"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "Q28",
+        "status": "ok",
+        "answer": "현재 자료에서 답을 뒷받침할 근거를 충분히 찾지 못했습니다.",
+        "abstained": true,
+        "correct": null,
+        "grounded": null,
+        "abstention_correct": true,
+        "latency_ms": 2365.04,
+        "citations": [],
+        "correct_citations": 0,
+        "searches": [
+          {
+            "origin": "agent",
+            "query": "대학 체육관 운영 시간",
+            "category": "university",
+            "keywords": [
+              "체육관",
+              "운영시간",
+              "대학"
+            ],
+            "hits": [
+              "56882e635cdddf2c308e8020d8a90c51760396c204c01d9ccde1deb0f972c107-0"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

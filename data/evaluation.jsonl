@@ -1,0 +1,28 @@
+{"id": "Q01", "language": "en", "question": "Which number should I call from a Korean mobile phone for immigration counselling?", "gold": ["contact.md"], "reference": "Dial 1345."}
+{"id": "Q02", "language": "en", "question": "What D-2 subtype does an associate degree use?", "gold": ["study-visa.md"], "reference": "D-2-1 is the associate-degree category."}
+{"id": "Q03", "language": "en", "question": "When must a student entering for a stay of over 90 days register?", "gold": ["registration.md"], "reference": "Generally within 90 days of entry."}
+{"id": "Q04", "language": "en", "question": "Which skills are tested in TOPIK I?", "gold": ["topik.md"], "reference": "Listening and reading."}
+{"id": "Q05", "language": "en", "question": "Can I lend my dormitory entry ID to a roommate?", "gold": ["housing.md"], "reference": "No. Residents use their own mobile student ID and cannot lend it to someone else."}
+{"id": "Q06", "language": "en", "question": "What is the exact spring 2028 tuition for the aircraft maintenance department?", "gold": [], "reference": "The collection gives no such tuition amount."}
+{"id": "Q07", "language": "en", "question": "What is the Wi-Fi password in the main library?", "gold": [], "reference": "The collection does not supply a library Wi-Fi password."}
+{"id": "Q08", "language": "ko", "question": "인하공전 수강신청 문의 전화번호는 무엇인가요?", "gold": ["academics.md"], "reference": "The course registration contact is 032-870-2034."}
+{"id": "Q09", "language": "ko", "question": "기숙사에서 7일 이상 외박할 때 언제까지 신청해야 하나요?", "gold": ["housing.md"], "reference": "Submit the online request at least one day before the absence."}
+{"id": "Q10", "language": "ko", "question": "한국어 연수와 석사 학위 과정의 비자 세부 유형은 각각 무엇인가요?", "gold": ["study-visa.md"], "reference": "Korean language training is D-4-1, master's study is D-2-3."}
+{"id": "Q11", "language": "ko", "question": "캠퍼스 우편번호와 대표 전화번호를 알려 주세요.", "gold": ["campus.md"], "reference": "22212 and 032-870-2114."}
+{"id": "Q12", "language": "ko", "question": "출입국관리법 제20조에서 체류자격 외 활동에 대해 사전에 누구의 허가를 요구하나요?", "gold": ["article20.txt"], "reference": "Prior permission of the Minister of Justice."}
+{"id": "Q13", "language": "ko", "question": "내년 5월 TOPIK 시험의 인천 시험장 호실은 어디인가요?", "gold": [], "reference": "No room assignment for that session is in the collection."}
+{"id": "Q14", "language": "ko", "question": "생활관 식당의 오늘 저녁 메뉴는 무엇인가요?", "gold": [], "reference": "The collection does not contain today's menu."}
+{"id": "Q15", "language": "en", "question": "Does TOPIK II include writing, and which levels does it assess?", "gold": ["topik.md"], "reference": "Yes. TOPIK II includes writing and evaluates levels 3 through 6."}
+{"id": "Q16", "language": "en", "question": "Which college office handles credit recognition?", "gold": ["academics.md"], "reference": "Contact the Academic Support Team at 032-870-2033."}
+{"id": "Q17", "language": "en", "question": "Does a D-2 student need permission before starting a part-time job?", "gold": ["employment.md"], "reference": "The student needs permission from the local immigration office before starting part-time work."}
+{"id": "Q18", "language": "en", "question": "What is the campus street address and postal code?", "gold": ["campus.md"], "reference": "100 Inha-ro, Michuhol-gu, Incheon, 22212."}
+{"id": "Q19", "language": "en", "question": "What visa subtype is used for a bachelor's degree, and what domestic number handles immigration enquiries?", "gold": ["study-visa.md", "contact.md"], "reference": "D-2-2 for a bachelor's degree. Dial 1345 in Korea."}
+{"id": "Q20", "language": "en", "question": "What is the price of a single dormitory room in spring 2028?", "gold": [], "reference": "The collection gives no such housing rate."}
+{"id": "Q21", "language": "en", "question": "On exactly which date will my personal scholarship be paid?", "gold": [], "reference": "The collection contains no individual scholarship payment date."}
+{"id": "Q22", "language": "ko", "question": "한국에서 출입국 상담을 받으려면 몇 번으로 전화하나요?", "gold": ["contact.md"], "reference": "Dial 1345 within Korea."}
+{"id": "Q23", "language": "ko", "question": "기숙사에서 배정받은 방을 제 마음대로 바꿀 수 있나요?", "gold": ["housing.md"], "reference": "Residents may not change their assigned rooms on their own."}
+{"id": "Q24", "language": "ko", "question": "TOPIK I에서는 어떤 두 가지 능력을 평가하나요?", "gold": ["topik.md"], "reference": "Listening and reading."}
+{"id": "Q25", "language": "ko", "question": "해외에서는 한국 유학 비자 신청서를 어디에 제출하나요?", "gold": ["study-visa.md"], "reference": "Apply at a Korean diplomatic mission abroad."}
+{"id": "Q26", "language": "ko", "question": "D-2 체류자격으로 아르바이트를 시작하기 전 어느 기관의 허가를 받아야 하나요?", "gold": ["employment.md"], "reference": "Permission from the local immigration office is required."}
+{"id": "Q27", "language": "ko", "question": "제 개인 졸업증명서의 발급 번호는 무엇인가요?", "gold": [], "reference": "There is no personal certificate number in the corpus."}
+{"id": "Q28", "language": "ko", "question": "내일 대학 체육관은 몇 시에 문을 닫나요?", "gold": [], "reference": "Tomorrow's sports hall closing time is not in the corpus."}
