@@ -1,9 +1,13 @@
 # AI Assistant for International Students
 
-**외국인 유학생을 위한 RAG 기반 AI 에이전트**  
-Generative AI Programming · Inha Technical College (인하공업전문대학) · 이원주 교수님
+**외국인 유학생을 위한 RAG 기반 AI 에이전트**
 
-A student can ask in English or Korean, open the passages cited in the answer, and follow the publisher's link. The starter collection covers college and academic contacts, dormitory rules, TOPIK, D-2 study, part-time employment, residence registration and immigration enquiries.
+[![CI](https://github.com/wayofell/international-student-rag-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/wayofell/international-student-rag-agent/actions/workflows/ci.yml)
+[![Python 3.11-3.13](https://img.shields.io/badge/python-3.11--3.13-blue.svg)](pyproject.toml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Code style: Ruff](https://img.shields.io/badge/code%20style-ruff-261230.svg)](pyproject.toml)
+
+An open-source, citation-verified English-Korean RAG assistant for international students in South Korea. Ask in English or Korean, inspect the exact original-language sentences supporting every claim, and open the publisher's source link (including PDF page anchors). The starter collection covers campus and academic contacts, dormitory rules, TOPIK, D-2 study visas, part-time work permission, foreign resident registration, and 1345 immigration counselling.
 
 ## Motivation
 
@@ -66,13 +70,16 @@ src/agents/                   Retrieval tool, agent policy and citation resoluti
 src/rag/                      Loading, chunking, embeddings, indexing and search
 src/services/                 Chat orchestration, languages and OpenAI configuration
 src/ui/                       Knowledge Base, references and English and Korean interface text
-data/raw/  data/sample/        Official-source material and isolated fictional documents
+data/raw/  data/sample/       Official-source material and isolated fictional documents
 data/sources.csv              Titles, source URLs, categories and available dates
 data/evaluation.jsonl         28 labelled questions across two languages
 scripts/                      Ingestion and evaluation commands
 tests/                        Document, storage, agent, evaluation and UI tests
-docs/                         Developer guides, measurements, team reports and source inventory
-.github/workflows/ci.yml      Lint, tests and container health checks
+docs/                         Architecture, guides, benchmarks, reports and source inventory
+.github/                      CI workflow, Dependabot, and Issue/PR templates
+CONTRIBUTING.md               Contribution workflow and source guidelines
+SECURITY.md                   Security policy and trust boundaries
+CHANGELOG.md                  Version history
 ```
 
 ## Environment
@@ -130,10 +137,31 @@ The corpus is a small dated snapshot. A PDF needs a readable text layer. A relat
 
 Future work includes independent bilingual grading, a larger held-out corpus from additional publishers, OCR for scanned official notices and a source-review workflow for policy changes.
 
-## Documentation and reports
+## Roadmap
+
+Planned improvements and areas where community contributions are especially welcome:
+
+- **OpenAI-compatible & local LLMs:** optional custom base URL support (e.g., Ollama, vLLM, or OpenRouter) for self-hosted deployments.
+- **Multi-university corpus packs:** configurable institution metadata and contributed public guides for additional Korean universities.
+- **Additional interface languages:** expanding beyond English and Korean (e.g., Russian, Chinese, Vietnamese, Japanese).
+- **OCR & policy refresh tooling:** OCR support for scanned PDF notices and scheduled source-freshness checks.
+- **Expanded evaluation:** larger held-out bilingual test sets with independent human grading.
+
+## Contributing and security
+
+Contributions, bug reports, and official source updates are welcome. See:
+
+- [Contributing guide](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md) · [Changelog](CHANGELOG.md)
+
+## Background and documentation
+
+Originally built for the **Generative AI Programming** course at **Inha Technical College (인하공업전문대학)** (Prof. 이원주), and maintained as an open-source reference implementation.
 
 - [English team report](docs/final_report_en.md)
 - [Academic report in Korean](docs/final_report_ko.md)
+- [Architecture and recovery design](docs/architecture.md)
+- [Evaluation design and results](docs/evaluation.md)
 - [Developer guide and requirement mapping](docs/requirements.md)
 - [API configuration](docs/api_configuration.md)
 - [Local setup and demonstration guide](docs/user_guide.md)
