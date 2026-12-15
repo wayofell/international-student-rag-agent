@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest a new capability, language, model provider, or UI improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem does this solve for international students or self-hosters?
+      placeholder: e.g., Students want to run the assistant with a free local LLM via Ollama instead of OpenAI.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe how you envision this feature working.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or additional context (optional)
+      description: Mention any workarounds, design trade-offs, or screenshots.

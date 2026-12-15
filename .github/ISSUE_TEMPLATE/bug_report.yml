@@ -1,0 +1,66 @@
+name: Bug report
+description: Report a bug, incorrect citation, or runtime error in the assistant.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue! Please make sure not to include personal student details or API keys.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly. If it is a wrong or missing citation, include the exact question and language used.
+      placeholder: e.g., Asking about dormitory rules in Korean returned no evidence even after indexing starter documents.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can maintainers reproduce the issue?
+      placeholder: |
+        1. Run `python scripts/ingest.py`
+        2. Open the chat in English / Korean
+        3. Ask "..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What did you expect to happen instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Execution mode
+      options:
+        - Local Python (with OPENAI_API_KEY)
+        - Local Python (key-free search mode)
+        - Docker Compose
+        - CLI script (ingest.py / evaluate.py)
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python version (3.11-3.13), and OpenAI model if applicable.
+      placeholder: e.g., macOS 15, Python 3.12, gpt-4.1-mini
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or search trace (optional)
+      description: Paste any relevant traceback or expanded "Search activity" output (remove secrets first).
+      render: text

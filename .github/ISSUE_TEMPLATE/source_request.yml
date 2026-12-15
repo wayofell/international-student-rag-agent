@@ -1,0 +1,57 @@
+name: Source document request or update
+description: Suggest a new official public document (university, TOPIK, visa, housing) or flag an outdated rule.
+title: "[Source]: "
+labels: ["documentation", "corpus"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template to request adding a public university/immigration source or updating an existing starter note whose rules have changed. Please only submit publicly accessible official sources.
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Topic category
+      options:
+        - university
+        - academics
+        - dormitory
+        - topik
+        - visa
+        - employment
+        - residence
+        - faq
+    validations:
+      required: true
+
+  - type: input
+    id: publisher
+    attributes:
+      label: Publisher or institution
+      placeholder: e.g., Inha Technical College / Hi Korea / NIIED
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: Official HTTPS source URL
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What should be added or updated?
+      description: Summarize the key facts, policy change, or missing information that students need.
+    validations:
+      required: true
+
+  - type: input
+    id: checked_date
+    attributes:
+      label: Date checked (YYYY-MM-DD)
+      placeholder: 2026-12-15
+    validations:
+      required: false
